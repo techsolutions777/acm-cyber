@@ -1,8 +1,10 @@
-import styles from '@/styles/Home.module.scss'
+import styles from '@/styles/Home.module.scss';
+import Navbar from '@/components/Navbar';
 
 export default function About() {
     return (
         <>
+        <Navbar/>
         <main className={styles.main}>
             <h1>About</h1>
             <div className={styles.description}>

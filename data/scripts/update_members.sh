@@ -1,3 +1,4 @@
+rm -rf tmp/
 mkdir tmp/
 src="../members.ts"
 new="tmp/members-new.ts"

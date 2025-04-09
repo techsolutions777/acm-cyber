@@ -6,427 +6,219 @@ export type PersonInfoProps = {
   photo: string;
 };
 
-const members: PersonInfoProps[] = [
+const members: PersonInfoProps[] = 
+[
   {
-    name: "Jason An",
+    name: "Alec Machlis",
     role: "Co-President",
     bio: "3rd year Computer Science major",
     pronouns: "he/him",
-    photo: "jason.webp",
+    photo: "alec.webp"
+  },
+  {
+    name: "Joshua Zhu",
+    role: "Co-President",
+    bio: "3rd year Computer Science major",
+    pronouns: "he/him",
+    photo: "joshua.webp"
   },
   {
     name: "Savannah Alanis",
-    role: "Co-President",
+    role: "Officer",
     bio: "3rd year Computer Science & Linguistics major",
     pronouns: "she/her",
-    photo: "savannah.webp",
-  },
-  {
-    name: "Gary Song",
-    role: "Officer",
-    bio: "4th year Computer Science & Math majors",
-    pronouns: "he/him",
-    photo: "gary.webp",
-  },
-  {
-    name: "Alec Machlis",
-    role: "Officer",
-    bio: "3rd year Computer Science major",
-    pronouns: "he/him",
-    photo: "alec.webp",
+    photo: "savannah.webp"
   },
   {
     name: "Andrew Kuai",
     role: "Officer",
     bio: "3rd year Computer Science & Engineering major",
     pronouns: "he/him",
-    photo: "andrew.webp",
+    photo: "andrew.webp"
   },
   {
     name: "Arnav Vora",
     role: "Officer",
     bio: "3rd year Computer Science & Engineering major",
     pronouns: "he/him",
-    photo: "arnav.webp",
+    photo: "arnav.webp"
   },
   {
     name: "Audrey Emis",
     role: "Officer",
     bio: "3rd year Computer Science major",
     pronouns: "she/her",
-    photo: "audrey.webp",
-  },
-  {
-    name: "Alexander Zhang",
-    role: "Officer",
-    bio: "3rd year Computer Science major",
-    pronouns: "he/him",
-    photo: "kaiphait.webp",
-  },
-  {
-    name: "Joshua Zhu",
-    role: "Officer",
-    bio: "3rd year Computer Science major",
-    pronouns: "he/him",
-    photo: "joshua.webp",
-  },
-  {
-    name: "Mark Epstein",
-    role: "Officer",
-    bio: "3rd year Computer Science major",
-    pronouns: "he/him",
-    photo: "mark.webp",
+    photo: "audrey.webp"
   },
   {
     name: "Ronak Badhe",
     role: "Officer",
     bio: "3rd year Computer Science major",
     pronouns: "he/him",
-    photo: "ronak.webp",
+    photo: "ronak.webp"
   },
   {
     name: "Enzo Saracen",
     role: "Officer",
     bio: "2nd year Computer Science major",
     pronouns: "",
-    photo: "",
+    photo: ""
   },
   {
     name: "Renuka Bhusari",
     role: "Officer",
     bio: "2nd year Computer Science & Linguistics major",
     pronouns: "",
-    photo: "renuka.webp",
+    photo: "renuka.webp"
   },
+
   {
-    name: "Rathul Anand",
+    name: "Roshni Dave",
     role: "Officer",
-    bio: "2nd year Computer Science & Linguistics, Math major",
+    bio: "1st year Transfer Mathematics of Computation major",
+    pronouns: "she/her",
+    photo: "roshni.webp"
+  },
+  {
+    name: "Danniell Xu",
+    role: "Officer",
+    bio: "2nd year Computer Science major",
+    pronouns: "he/him",
+    photo: "danniell.webp"
+  },
+  {
+    name: "Katie Min",
+    role: "Officer",
+    bio: "1st year Computer Science major",
+    pronouns: "she/her",
+    photo: ""
+  },
+  {
+    name: "Hunter Kang",
+    role: "Officer",
+    bio: "2nd year Mathematics of Computation major",
+    pronouns: "he/him",
+    photo: "hunter.webp"
+  },
+  {
+    name: "Cathleen Qiao",
+    role: "Officer",
+    bio: "2nd year Physics Major",
+    pronouns: "she/her",
+    photo: ""
+  },
+  {
+    name: "Ryan Chang",
+    role: "Officer",
+    bio: "2nd year Electrical Engineering major",
+    pronouns: "he/him",
+    photo: ""
+  },
+  {
+    name: "Layah Vigneaud",
+    role: "Officer",
+    bio: "2nd year Computer Science major",
+    pronouns: "she/her",
+    photo: ""
+  },
+  {
+    name: "Chloe Brandon",
+    role: "Cyber Lab",
+    bio: "",
     pronouns: "",
-    photo: "rathul.webp",
-  },
-  {
-    name: "Benson Liu",
-    role: "Advisor",
-    bio: "4th year Computer Science major",
-    pronouns: "he/him",
-    photo: "bliu.webp",
-  },
-  {
-    name: "Salma Alandary",
-    role: "Advisor",
-    bio: "1st year Computer Science masters",
-    pronouns: "she/her",
-    photo: "salma.webp",
-  },
-  {
-    name: "Parnika Chaturvedi",
-    role: "Cyber Lab",
-    bio: "1st year Computer Science major",
-    pronouns: "she/her",
-    photo: "",
-  },
-  {
-    name: "Camilla Chan",
-    role: "Cyber Lab",
-    bio: "1st year Computer Engineering major",
-    pronouns: "she/her",
-    photo: "",
-  },
-  {
-    name: "Deepika Sharma",
-    role: "Cyber Lab",
-    bio: "1st year Mathematics of Computation major",
-    pronouns: "she/her",
-    photo: "",
-  },
-  {
-    name: "Shen Luo",
-    role: "Cyber Lab",
-    bio: "1st year Transfer Computer Science & Linguistics major",
-    pronouns: "she/her",
-    photo: "",
-  },
-  {
-    name: "David Sun",
-    role: "Cyber Lab",
-    bio: "1st year Mathematics of Computation major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Lily Wu",
-    role: "Cyber Lab",
-    bio: "1st year Computer Science major",
-    pronouns: "she/her",
-    photo: "",
-  },
-  {
-    name: "Hanson Zhao",
-    role: "Cyber Lab",
-    bio: "1st year Data Theory major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Isaac Khabra",
-    role: "Cyber Lab",
-    bio: "1st year Computer Science major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Nikhil Jadav",
-    role: "Cyber Lab",
-    bio: "1st year Computer Science & Engineering major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Alex Acosta-You",
-    role: "Cyber Lab",
-    bio: "1st year Bioengineering major",
-    pronouns: "he/him",
-    photo: "",
+    photo: ""
   },
   {
     name: "Kevin Wong",
     role: "Cyber Academy",
     bio: "2nd year Undeclared Engineering major",
     pronouns: "he/him",
-    photo: "kevinWong.webp",
-  },
-  {
-    name: "Sahil Gattu",
-    role: "Cyber Lab",
-    bio: "1st year Computer Science major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Joshua Jin",
-    role: "Cyber Lab",
-    bio: "1st year Mathematics of Computation major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Katie Min",
-    role: "Cyber Lab",
-    bio: "1st year Computer Science major",
-    pronouns: "she/her",
-    photo: "",
-  },
-  {
-    name: "Eddie He",
-    role: "Cyber Academy",
-    bio: "2nd year Statistics/Data Science major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Melissa Guo",
-    role: "Cyber Lab",
-    bio: "1st year Computer Science major",
-    pronouns: "she/her",
-    photo: "",
-  },
-  {
-    name: "Kyle Kim",
-    role: "Cyber Lab",
-    bio: "1st year Civil Engineering major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Maya Zuo-Yu",
-    role: "Cyber Lab",
-    bio: "1st year Computer Science & Engineering major",
-    pronouns: "he/him, she/her, they/them",
-    photo: "",
-  },
-  {
-    name: "Alex Giang",
-    role: "Cyber Lab",
-    bio: "1st year Statistics/Data Science major",
-    pronouns: "he/them",
-    photo: "",
-  },
-  {
-    name: "Daniel Mastick",
-    role: "Cyber Lab",
-    bio: "1st year Computer Science, Economics major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Nathan Cheng",
-    role: "Cyber Lab",
-    bio: "1st year Physics major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Kyle Pak",
-    role: "Cyber Lab",
-    bio: "1st year Electrical Engineering major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Esha Shivakumar",
-    role: "Cyber Lab",
-    bio: "1st year Computer Science & Linguistics major",
-    pronouns: "she/her",
-    photo: "",
-  },
-  {
-    name: "Justin Lui",
-    role: "Cyber Lab",
-    bio: "1st year Transfer Computer Science major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Yashica Prasad",
-    role: "Psi Beta Rho",
-    bio: "2nd year Computer Science major",
-    pronouns: "she/her",
-    photo: "",
-  },
-  {
-    name: "Alyssa Wong",
-    role: "Psi Beta Rho",
-    bio: "1st year Computer Science major",
-    pronouns: "she/her",
-    photo: "alyssawong.webp",
-  },
-  {
-    name: "Leon Lenk",
-    role: "Cyber Lab",
-    bio: "3rd year Computer Science major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Anthony Fangqing Yu",
-    role: "Psi Beta Rho",
-    bio: "3rd year Computer Science major",
-    pronouns: "he/him",
-    photo: "anthony.webp",
-  },
-  {
-    name: "Alex An",
-    role: "Cyber Academy",
-    bio: "1st year Applied Mathematics major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Alexander Edwards",
-    role: "Cyber Academy",
-    bio: "2nd year Transfer Computer science major",
-    pronouns: "he/him",
-    photo: "alexanderEdwards.webp",
-  },
-  {
-    name: "Aidan Shahmaram",
-    role: "Cyber Academy",
-    bio: "1st year Computer Science major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Alyssa Leung",
-    role: "Cyber Academy",
-    bio: "1st year Computer Science major",
-    pronouns: "she/her",
-    photo: "alyssaleung.webp",
-  },
-  {
-    name: "Hunter Kang",
-    role: "Cyber Academy",
-    bio: "2nd year Mathematics of Computation major",
-    pronouns: "he/him",
-    photo: "hunter.webp",
-  },
-  {
-    name: "Roshni Dave",
-    role: "Psi Beta Rho",
-    bio: "1st year Transfer Mathematics of Computation major",
-    pronouns: "she/her",
-    photo: "roshni.webp",
-  },
-  {
-    name: "Harini Akurathi",
-    role: "Cyber Lab",
-    bio: "1st year Computational and Systems Biology major",
-    pronouns: "she/her",
-    photo: "harini.webp",
+    photo: "kevinWong.webp"
   },
   {
     name: "Sophia Miles",
     role: "Cyber Academy",
     bio: "1st year Mathematics of Computation major",
     pronouns: "she/her",
-    photo: "sophia.webp",
+    photo: "sophia.webp"
   },
   {
-    name: "M-Omar Yousufi",
+    name: "Alyssa Leung",
     role: "Cyber Academy",
-    bio: "1st year Transfer Computer Science & Linguistics major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Alex de la Cueva Tamanaha",
-    role: "Cyber Lab",
     bio: "2nd year Computer Science major",
-    pronouns: "he/him",
-    photo: "",
+    pronouns: "she/her",
+    photo: "alyssaleung.webp"
   },
   {
-    name: "Euan Lim",
+    name: "Nicolas Crespo",
+    role: "Cyber Lab",
+    bio: "",
+    pronouns: "",
+    photo: ""
+  },
+  {
+    name: "Christopher Maruca",
+    role: "Cyber Lab",
+    bio: "",
+    pronouns: "",
+    photo: ""
+  },
+  {
+    name: "Reva Mahajan",
+    role: "Cyber Lab",
+    bio: "",
+    pronouns: "",
+    photo: ""
+  },
+  {
+    name: "Max Cabilangan",
+    role: "Cyber Lab",
+    bio: "2nd year Linguistics and Computer Science and Political Science majors",
+    pronouns: "he/him",
+    photo: ""
+  },
+  {
+    name: "Eddie He",
     role: "Cyber Academy",
-    bio: "1st year Computer Science major",
+    bio: "2nd year Statistics/Data Science major",
     pronouns: "he/him",
-    photo: "",
+    photo: ""
   },
   {
-    name: "Kevin Zhao",
-    role: "Psi Beta Rho",
-    bio: "2nd year Computer Science major",
-    pronouns: "he/him, she/her, they/them",
-    photo: "kevinZhao.webp",
-  },
-  {
-    name: "Danniell Xu",
-    role: "Psi Beta Rho",
-    bio: "2nd year Computer Science major",
-    pronouns: "he/him",
-    photo: "danniell.webp",
-  },
-  {
-    name: "Jonathan Tam",
-    role: "Cyber Lab",
-    bio: "1st year Mechanical Engineering major",
-    pronouns: "he/him",
-    photo: "",
-  },
-  {
-    name: "Samyukhtha Rajkumar Sridevi ",
+    name: "Parnika Chaturvedi",
     role: "Cyber Lab",
     bio: "1st year Computer Science major",
     pronouns: "she/her",
-    photo: "samyukhtha.webp",
+    photo: ""
   },
   {
-    name: "Daniel Luan",
+    name: "Esha Shivakumar",
     role: "Cyber Lab",
-    bio: "1st year Computer Science major",
-    pronouns: "he/him",
-    photo: "",
+    bio: "1st year Lingustics and Computer Science major",
+    pronouns: "she/her",
+    photo: ""
   },
+  {
+    name: "Tejasvi Aynor",
+    role: "Cyber Academy",
+    bio: "",
+    pronouns: "",
+    photo: ""
+  },
+  {
+    name: "Chaaya Patel",
+    role: "Cyber Lab",
+    bio: "",
+    pronouns: "",
+    photo: ""
+  },
+  {
+    name: "Alyssa Wong",
+    role: "Psi Beta Rho",
+    bio: "1st year Computer Science major",
+    pronouns: "she/her",
+    photo: "alyssawong.webp"
+  }
 ];
 
 export default members;
